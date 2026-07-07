@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ruan Carlos — desenvolvedor Front-end em formação. Um portfólio versionado: role a página e acompanhe a construção da minha primeira versão.">
+<title>Ruan Carlos — em construção, versão por versão</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Fundo: chuva de código binário nítida, nas cores do site -->
+<canvas id="fundo-codigo" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"></div>
+
+<div id="barra-build" aria-hidden="true"></div>
+
+<aside id="hud" aria-label="Progresso de leitura como versão">
+  <div class="linha1"><span>ruan@build</span><span>ao vivo</span></div>
+  <div class="versao" id="hud-versao">v0.1.0</div>
+  <div class="status" id="hud-status">construindo…</div>
+</aside>
+
+<header class="topo">
+  <a class="logo mono" href="#topo">ruan<span>@</span>v1</a>
+  <nav class="nav" aria-label="Menu principal">
+    <a href="#v020">começo</a>
+    <a href="#v040">o curso</a>
+    <a href="#v060">habilidades</a>
+    <a href="#v080">projetos</a>
+    <a href="#v090">pessoas</a>
+    <a href="#v100">futuro</a>
+  </nav>
+</header>
+
+<section class="hero" id="topo">
+  <div class="chip revelar visivel"><span class="ponto"></span> disponível para oportunidades</div>
+  <p class="tagline"><span class="prompt">$</span> construindo a primeira versão de mim <span class="cursor"></span></p>
+  <h1>Oi, eu sou o Ruan.<br>E ainda estou na <span class="ver">versão 0.1</span> — <span class="destaque-serif">de propósito.</span></h1>
+  <p class="sub">
+    Sou desenvolvedor Front-end em formação no Entra21. Em vez de fingir que já cheguei pronto,
+    resolvi mostrar o processo: este site conta minha história como se eu fosse um projeto em
+    desenvolvimento — porque, sinceramente, é exatamente isso que eu sou.
+  </p>
+  <div class="dica">↓ conforme você rola a página, <b>minha versão vai subindo</b> ali no canto. Vai por partes, como eu fui.</div>
+</section>
+
+<section class="release" id="v020">
+  <div class="release-cab revelar">
+    <span class="num">01</span>
+    <span class="tag-versao">v0.2</span>
+    <h2>Onde tudo começou</h2>
+  </div>
+  <p class="resumo revelar">Antes de qualquer linha de código, existia só uma <em>curiosidade insistente</em>.</p>
+  <div class="notas">
+    <div class="nota add revelar"><span class="sinal">+</span><div><span class="titulo">Curiosidade por tecnologia</span><span class="det">Eu sempre quis entender como as coisas funcionavam por dentro — inteligência artificial, automação, essas soluções que facilitam o dia a dia das pessoas.</span></div></div>
+    <div class="nota add revelar"><span class="sinal">+</span><div><span class="titulo">O interesse virou decisão</span><span class="det">Eu tinha um monte de ideias na cabeça, mas não sabia transformá-las em algo funcionando de verdade. Foi aí que o Entra21 entrou na minha vida.</span></div></div>
+    <div class="nota mod revelar"><span class="sinal">~</span><div><span class="titulo">Uma mudança de cabeça</span><span class="det">Descobri que programar não é só escrever código: é pensar em soluções, testar, errar (bastante), corrigir e melhorar. E eu gostei disso.</span></div></div>
+  </div>
+</section>
+
+<section class="release" id="v040">
+  <div class="release-cab revelar">
+    <span class="num">02</span>
+    <span class="tag-versao">v0.4</span>
+    <h2>O curso que mudou o jogo</h2>
+  </div>
+  <p class="resumo revelar">O Entra21 virou o lugar onde essa versão de mim está sendo <em>construída todos os dias</em>.</p>
+  <div class="notas">
+    <div class="nota add revelar"><span class="sinal">+</span><div><span class="titulo">Base técnica de verdade</span><span class="det">Aprendi a estruturar com HTML, dar vida com CSS, criar interação com JavaScript e a versionar tudo com Git e GitHub — sem apagar a pasta inteira quando dá errado.</span></div></div>
+    <div class="nota add revelar"><span class="sinal">+</span><div><span class="titulo">Olhar além do código</span><span class="det">Entendi que fazer um projeto é pensar em quem vai usar, ajustar os detalhes e deixar tudo mais claro pra outra pessoa, não só pra mim.</span></div></div>
+    <div class="nota add revelar"><span class="sinal">+</span><div><span class="titulo">Gente que puxa a gente pra cima</span><span class="det">As dúvidas divididas com a turma e a orientação dos professores fizeram eu aprender muito mais rápido do que sozinho.</span></div></div>
+    <div class="nota mod revelar"><span class="sinal">~</span><div><span class="titulo">Persistência atualizada</span><span class="det">Aprendi que praticar um pouco todos os dias constrói uma base mais forte do que virar noites de vez em quando.</span></div></div>
+  </div>
+</section>
+
+<section class="release" id="v060">
+  <div class="release-cab revelar">
+    <span class="num">03</span>
+    <span class="tag-versao">v0.6</span>
+    <h2>O que eu já sei (sendo honesto)</h2>
+  </div>
+  <p class="resumo revelar">Nada de barrinhas com 90%. Prefiro dizer <em>exatamente</em> em que pé estou com cada coisa.</p>
+  <div class="habs">
+    <div class="hab revelar"><div><h3>HTML5</h3><p>Estruturo páginas com segurança e me preocupo com semântica e acessibilidade.</p></div><span class="selo confortavel">confortável</span></div>
+    <div class="hab revelar"><div><h3>CSS3</h3><p>Layouts responsivos, animações e aquele ajuste fino que ninguém percebe mas faz diferença.</p></div><span class="selo confortavel">confortável</span></div>
+    <div class="hab revelar"><div><h3>JavaScript</h3><p>Já crio interações e manipulo dados, e sigo praticando todos os dias pra ir mais fundo.</p></div><span class="selo praticando">praticando</span></div>
+    <div class="hab revelar"><div><h3>Git & GitHub</h3><p>Versiono meus projetos e estou pegando o jeito de trabalhar como em equipe de verdade.</p></div><span class="selo praticando">praticando</span></div>
+    <div class="hab revelar"><div><h3>Angular</h3><p>Meus primeiros passos com framework — ainda engatinhando, mas animado.</p></div><span class="selo explorando">explorando</span></div>
+  </div>
+</section>
+
+<section class="release" id="v080">
+  <div class="release-cab revelar">
+    <span class="num">04</span>
+    <span class="tag-versao">v0.8</span>
+    <h2>Coisas que eu já construí</h2>
+  </div>
+  <p class="resumo revelar">Cada projeto foi uma chance de transformar o que aprendi em <em>algo funcionando de verdade</em>.</p>
+  <div class="builds">
+    <article class="build revelar">
+      <span class="led" aria-hidden="true"></span>
+      <div>
+        <h3>Cadastro de Filmes</h3>
+        <p class="meta-build">javascript · concluído</p>
+        <p>Fiz durante os estudos de JavaScript, praticando cadastro e manipulação de informações. Foi onde a lógica começou a fazer sentido pra mim.</p>
+      </div>
+    </article>
+    <article class="build revelar">
+      <span class="led" aria-hidden="true"></span>
+      <div>
+        <h3>Página de Turismo</h3>
+        <p class="meta-build">html + css · concluído</p>
+        <p>Uma página visual e responsiva onde eu pude caprichar no layout e entender na prática o que é design pensado pro usuário.</p>
+      </div>
+    </article>
+    <article class="build revelar">
+      <span class="led" aria-hidden="true"></span>
+      <div>
+        <h3>Estudos com IA</h3>
+        <p class="meta-build">exploração contínua · em andamento</p>
+        <p>Uso ferramentas de inteligência artificial como apoio pra aprender mais rápido, produzir melhor e imaginar soluções novas.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="release" id="v090">
+  <div class="release-cab revelar">
+    <span class="num">05</span>
+    <span class="tag-versao">v0.9</span>
+    <h2>As pessoas dessa história</h2>
+  </div>
+  <p class="contrib-intro revelar">Ninguém constrói uma versão melhor de si <em>sozinho</em>. A turma e os professores do Entra21 fazem parte direta desse processo — e merecem aparecer aqui.</p>
+  <div class="fotos revelar">
+    <figure class="foto">
+      <img src="img/turma.jpg" alt="Foto da turma do Entra21">
+      <figcaption>A turma que aprende (e sofre com bugs) junto comigo.</figcaption>
+    </figure>
+    <figure class="foto">
+      <img src="img/turma 2.jpeg" alt="Outra foto da turma do Entra21">
+      <figcaption>Registro da caminhada — cada um construindo a própria versão.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="release" id="v100">
+  <div class="release-cab revelar">
+    <span class="num">06</span>
+    <span class="tag-versao">v1.0</span>
+    <h2>Pra onde eu quero ir</h2>
+  </div>
+  <p class="resumo revelar">O que está planejado para as <em>próximas versões</em> de mim.</p>
+  <div class="roadmap">
+    <div class="milestone revelar">
+      <span class="v">v1.1</span>
+      <div><h3>Primeira oportunidade</h3><p>Entrar na área de tecnologia e aprender com problemas reais, ao lado de gente mais experiente.</p></div>
+    </div>
+    <div class="milestone revelar">
+      <span class="v">v1.2</span>
+      <div><h3>Estudo contínuo</h3><p>Aprofundar JavaScript, evoluir no Angular e fortalecer minha base de Front-end.</p></div>
+    </div>
+    <div class="milestone revelar">
+      <span class="v">v2.0</span>
+      <div><h3>Projetos próprios</h3><p>Criar páginas e ferramentas que resolvam necessidades reais do dia a dia das pessoas.</p></div>
+    </div>
+    <div class="milestone revelar">
+      <span class="v">v3.0</span>
+      <div><h3>Tecnologia e IA</h3><p>Explorar automação e inteligência artificial pra construir soluções mais inteligentes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <p class="term revelar"><span class="ok">✓</span> você leu tudo em <span id="tempo-leitura">0</span> segundos — obrigado por chegar até aqui</p>
+  <h2 class="revelar">Você acabou de conhecer a <span class="ver">v1.0-beta</span> de mim.</h2>
+  <p class="revelar">Beta, porque eu ainda estou em desenvolvimento — e pretendo continuar lançando versões melhores. Se quiser acompanhar (ou fazer parte) das próximas, os links estão aqui embaixo.</p>
+</section>
+
+<footer class="rodape">
+  <p>© 2026 Ruan Carlos · feito à mão, versão por versão</p>
+  <nav aria-label="Links de contato">
+    <a href="https://github.com/ruancarlosleite" target="_blank" rel="noopener">github</a>
+    <a href="https://www.linkedin.com/in/ruan-carlos-leite/" target="_blank" rel="noopener">linkedin</a>
+    <a href="mailto:ruancarlosleite012@gmail.com">e-mail</a>
+  </nav>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
